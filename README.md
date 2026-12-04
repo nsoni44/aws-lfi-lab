@@ -1,5 +1,7 @@
 # AWS LFI Lab
 
+> **Authorized use only.** This lab is for learning and testing in AWS accounts you own or have written permission to test. It can expose or destroy data. Do not run it against any other system.
+
 A hands-on lab for exploring Local File Inclusion (LFI) vulnerabilities and their exploitation in AWS environments. This project provides a series of scripts and resources to simulate, detect, and exploit LFI scenarios, as well as to extract sensitive information and interact with AWS services.
 
 ---
@@ -39,8 +41,7 @@ aws-lfi-lab/
 └── shared/
     ├── config.json         # Configuration file
     ├── helpers.py          # Shared helper functions
-    ├── memory.json         # Persistent memory for scripts
-    └── __pycache__/        # Python cache files
+    ├── memory.json         # Created at runtime (git-ignored)
 ```
 
 ---
